@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "qq-bot": {
+      "command": "qq_tools.exe",
+      "args": []
+    }
+  }
+}
